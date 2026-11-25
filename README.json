@@ -48,7 +48,7 @@
                 "open_issues": 41,
                 "owner": "cpp-best-practices",
                 "repo": "cppbestpractices",
-                "stars": 8858,
+                "stars": 8860,
                 "topics": [
                   "best-practices",
                   "cpp"
@@ -66,7 +66,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T03:28:53.902Z",
+    "last_updated": "2026-11-25T01:37:24.407Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of resources on modern C++",
