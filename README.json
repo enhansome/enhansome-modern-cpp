@@ -19,7 +19,7 @@
             "open_issues": 250,
             "owner": "isocpp",
             "repo": "CppCoreGuidelines",
-            "stars": 45508,
+            "stars": 45515,
             "topics": []
           },
           "first_seen": "2026-10-06T14:40:59.376Z"
@@ -48,7 +48,7 @@
                 "open_issues": 41,
                 "owner": "cpp-best-practices",
                 "repo": "cppbestpractices",
-                "stars": 8860,
+                "stars": 8862,
                 "topics": [
                   "best-practices",
                   "cpp"
@@ -66,7 +66,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:55:19.246Z",
+    "last_updated": "2026-12-02T14:37:51.779Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of resources on modern C++",
